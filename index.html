@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ModexTech — Embroidery Digitizing, Web & Graphic Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="icon" type="image/png" href="./images/Modextech logo.png">
+</head>
+<body>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/16472507087" class="wa-float" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16 0C7.163 0 0 7.163 0 16c0 2.824.737 5.476 2.027 7.782L0 32l8.468-2.001A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.79-1.857l-.487-.29-5.027 1.187 1.21-4.896-.317-.502A13.267 13.267 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zM23.2 19.467c-.39-.195-2.307-1.137-2.664-1.267-.357-.13-.617-.195-.877.195-.26.39-1.007 1.267-1.233 1.527-.227.26-.454.293-.844.098-.39-.195-1.644-.606-3.131-1.93-1.157-1.031-1.939-2.305-2.166-2.695-.227-.39-.024-.6.17-.794.176-.174.39-.455.585-.682.195-.228.26-.39.39-.65.13-.26.065-.488-.033-.683-.098-.195-.877-2.112-1.202-2.893-.316-.76-.638-.657-.877-.668-.227-.01-.487-.013-.747-.013s-.682.098-1.04.488c-.357.39-1.364 1.333-1.364 3.25s1.397 3.772 1.592 4.032c.195.26 2.747 4.192 6.655 5.877.929.4 1.655.64 2.22.82.933.296 1.782.254 2.453.154.748-.112 2.307-.943 2.632-1.854.325-.91.325-1.69.228-1.854-.098-.163-.357-.26-.747-.455z"/>
+  </svg>
+</a>
+<div class="wa-label">Chat on WhatsApp</div>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" id="closeNav">✕</button>
+  <a href="#" onclick="showPage('home');toggleNav()">Home</a>
+  <a href="#" onclick="showPage('home');scrollTo('services');toggleNav()">Services</a>
+  <a href="#" onclick="showPage('portfolio');toggleNav()">Portfolio</a>
+  <a href="#" onclick="showPage('home');scrollTo('alt-bg');toggleNav()">Pricing</a>
+  <a href="#" onclick="showPage('home');scrollTo('contact');toggleNav()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+   <a href="#" class="logo">
+  <img src="./images/Modextech logo bg remove.png" alt="Logo">
+  <span>Modex<span>Tech</span></span>
+</a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')" class="active" id="nav-home">Home</a></li>
+    <li><a href="#" onclick="showPage('home');scrollToId('services')">Services</a></li>
+    <li><a href="#" onclick="showPage('portfolio')" id="nav-portfolio">Portfolio</a></li>
+    <li><a href="#" onclick="showPage('home');scrollToId('alt-bg')">Pricing</a></li>
+    <li><a href="#" onclick="showPage('home');scrollToId('contact')">Contact</a></li>
+    <li><a href="#" onclick="showPage('home');scrollToId('contact')" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══════════ HOME PAGE ══════════ -->
+<div class="page active" id="page-home">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge">⭐ Trusted by 200+ clients worldwide</div>
+      <h1>Premium <em>Embroidery</em><br>& Digital Services</h1>
+      <p class="hero-desc">ModexTech is a digital service provider specializing in professional digitizing, web design & development, and graphic designing. We help businesses build a strong online presence with creative, high-quality solutions.
+       Our expertise includes custom web design, logo & branding, and embroidery digitizing, ensuring every project meets modern standards with a focus on quality and performance.
+       Our goal is to deliver reliable, affordable, and impactful solutions that help your business grow.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-gold" onclick="scrollToId('contact')">Get Free Quote →</a>
+        <a href="#" class="btn-outline" onclick="showPage('portfolio')">View Our Work</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-n">300<span>+</span></div>
+          <div class="stat-l">Projects Done</div>
+        </div>
+        <div>
+          <div class="stat-n">98<span>%</span></div>
+          <div class="stat-l">Satisfaction</div>
+        </div>
+        <div>
+          <div class="stat-n">24<span>hr</span></div>
+          <div class="stat-l">Avg Delivery</div>
+        </div>
+        <div>
+          <div class="stat-n">2<span>+</span></div>
+          <div class="stat-l">Years Exp.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Machine Images -->
+    <div class="hero-visual">
+
+     <!-- Card 1: Embroidery Machine -->
+<div class="float-img fi1">
+  <div class="img-placeholder machine-illustration">
+
+    <video class="machine-video" autoplay muted loop playsinline>
+      <source src="./images/section video.mp4" type="video/mp4">
+      Your browser does not support video tag.
+    </video>
+
+    <div class="img-badge">Embroidery Machine</div>
+
+  </div>
+</div>
+
+      <div class="float-img fi2">
+  <div class="img-placeholder embroidery-preview">
+
+    <img src="./images/digitizing design 1.jpeg" alt="Embroidery Design">
+
+    <div class="img-badge" style="background:rgba(201,146,42,0.9)">
+      Digitized Design
+    </div>
+
+  </div>
+</div>
+    <div class="float-img fi3">
+  <div class="img-placeholder">
+
+    <video class="machine-video" autoplay muted loop playsinline>
+      <source src="./images/final hat embroidery.mp4" type="video/mp4">
+    </video>
+
+    <div class="img-badge">
+      Hat Embroidery
+    </div>
+
+  </div>
+</div>
+
+     <div class="float-img fi4">
+  <div class="img-placeholder patch-preview">
+
+    <img src="./images/patch design.jpeg" alt="Patch Design">
+
+    <div class="img-badge" style="background:rgba(26,58,40,0.9); color:#34d399">
+      Custom Patch
+    </div>
+
+  </div>
+</div>
+
+    </div><!-- end hero-visual -->
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-icon">⚡</span> 24-Hour Turnaround</div>
+  <div class="trust-item"><span class="trust-icon">✓</span> All Machine Formats</div>
+  <div class="trust-item"><span class="trust-icon">🔄</span> Free Revisions</div>
+  <div class="trust-item"><span class="trust-icon">🌍</span> Serving 40+ Countries</div>
+  <div class="trust-item"><span class="trust-icon">💬</span> 24/7 Support</div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-label reveal">Our Services</div>
+    <h2 class="sec-title reveal">Crafting Excellence<br><span>Across Every Medium</span></h2>
+    <p class="sec-sub reveal">Our primary specialty is embroidery digitizing, vector art, and patch design — backed by full web development and graphic design capabilities.</p>
+
+    <!-- PRIMARY SERVICE -->
+    <div class="main-service-grid reveal">
+      <div class="main-svc-card primary-card">
+        <div class="primary-badge">⭐ Core Service</div>
+        <div class="svc-icon-wrap icon-light">🪡</div>
+        <div class="svc-tag tag-white">Primary Service</div>
+        <h3>Embroidery Digitizing, Vector Art & Patches</h3>
+        <p>Industry-leading precision in converting your artwork into machine-ready embroidery files. We handle every format, style, and complexity — from simple logos to detailed full-back jacket designs.</p>
+        <ul class="svc-features">
+          <li>DST, PES, JEF, EMB, HUS formats</li>
+          <li>3D Puff & foam embroidery</li>
+          <li>Custom chenille & tackle twill patches</li>
+          <li>Raster to vector conversion</li>
+          <li>Logo & artwork digitizing</li>
+          <li>Military, sports & corporate patches</li>
+        </ul>
+        <a href="#" class="svc-cta" onclick="scrollToId('contact')">Get a Free Quote →</a>
+      </div>
+
+      <div class="main-svc-card">
+        <div class="svc-icon-wrap icon-blue">💻</div>
+        <div class="svc-tag tag-white">Web Services</div>
+        <h3 class="service-section-color">Web Development</h3>
+        <p>Modern, responsive websites and web applications built with cutting-edge technologies. From landing pages to full e-commerce platforms.</p>
+        <ul class="svc-features" >
+          <li>React & Next.js apps</li>
+          <li>E-commerce stores</li>
+          <li>CMS & WordPress</li>
+          <li>UI/UX Design</li>
+        </ul>
+        <a href="#" class="svc-cta" onclick="scrollToId('contact')">Learn More →</a>
+      </div>
+
+      <div class="main-svc-card">
+        <div class="svc-icon-wrap icon-sage">
+  <img src="./images/graphic designing service card img.png" alt="Graphic Design Icon">
+</div>
+        <div class="svc-tag tag-white">Design</div>
+        <h3  class="service-section-color">Graphic Design</h3>
+        <p>Compelling visual identities, brand materials, and print-ready designs that make a lasting impression across all platforms.</p>
+        <ul class="svc-features">
+          <li>Logo & brand identity</li>
+          <li>Social media graphics</li>
+          <li>Packaging & print</li>
+          <li>Marketing materials</li>
+        </ul>
+        <a href="#" class="svc-cta" onclick="scrollToId('contact')">Learn More →</a>
+      </div>
+    </div>
+
+    <!-- OTHER SERVICES -->
+    <div style="margin-top:3.5rem">
+      <div class="section-label reveal" style="margin-bottom:1.2rem">Also Available</div>
+      <div class="other-services-grid reveal">
+        <div class="other-svc-card">
+          <div class="svc-icon-wrap icon-warm">🖨️</div>
+          <h4>Screen Printing Digitizing</h4>
+          <p>Ready-to-print vector files optimized for screen printing and heat transfer applications.</p>
+        </div>
+        <div class="other-svc-card">
+          <div class="svc-icon-wrap icon-sage">📐</div>
+          <h4>CAD & Technical Drawing</h4>
+          <p>Precise technical drawings and CAD files for manufacturing, laser cutting, and CNC operations.</p>
+        </div>
+      
+        <div class="other-svc-card">
+          <div class="svc-icon-wrap icon-warm">🏷️</div>
+          <h4>Label & Tag Design</h4>
+          <p>Custom woven labels, hang tags, and packaging design for apparel and merchandise brands.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY PREVIEW -->
+<section class="alt-bg" id="gallery-preview">
+  <div class="section-inner">
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-bottom:2.5rem;">
+      <div>
+        <div class="section-label reveal">Our Work</div>
+        <h2 class="sec-title reveal">Featured <span>Projects</span></h2>
+      </div>
+      <a href="#" class="btn-outline reveal" onclick="showPage('portfolio')" style="margin-bottom:0.8rem">View All Work →</a>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/img4.jpeg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Vector Design</span>
+      <h4>Streamer design</h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Vectro Design</div>
+    <h4>Streamer design</h4>
+  </div>
+</div>
+
+      <div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/img5.jpeg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Designing</span>
+      <h4>Gaming Poster</h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Gamer design</div>
+    <h4>Detailed gaming poster</h4>
+  </div>
+</div>
+
+      <div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/feature work 1.jpeg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Embroidery Digitizing</span>
+      <h4>Detailed Embroidery Design</h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Embroidery</div>
+    <h4>Character Embroidery</h4>
+  </div>
+</div>
+
+      <div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/feature work 2.jpeg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Embroidery</span>
+      <h4>Sports Bike Embroidery </h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Embroidery</div>
+    <h4>Sports Bike Embroidery</h4>
+  </div>
+</div>
+
+
+ <div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/designing 2.jpg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Character Design</span>
+      <h4>Game character</h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Character Design</div>
+    <h4>Futuristic character</h4>
+  </div>
+</div>
+
+ <div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/digitizing 5.jpeg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Vector Designing</span>
+      <h4>Honeycomb</h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Vector Design</div>
+    <h4>Honeycomb T-shirt print</h4>
+  </div>
+</div>
+
+
+
+<div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/designing 1.jpeg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Twitch Logo </span>
+      <h4>Gamer logo</h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Streamer logo</div>
+    <h4>Detailed gaming logo</h4>
+  </div>
+</div>
+
+
+
+<div class="gallery-card">
+  <div class="g-thumb">
+    <div class="g-thumb-inner gb4">
+
+      <img src="./images/embroidery.jpeg" alt="Star Badge Patch">
+
+    </div>
+
+    <div class="g-overlay">
+      <span>Embroidery</span>
+      <h4>High quality embroidery<h4>
+    </div>
+  </div>
+
+  <div class="g-info">
+    <div class="g-cat">Embroidery Digitzing</div>
+    <h4>High quality embroidery</h4>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+<!------Why choose us --------------->
+<section class="brand-highlight-area">
+    <div class="content-wrapper">
+      <div class="intro-head">
+        <div class="badge-tag">Why partner with us</div>
+        <h2 class="main-heading fade-up">Choose <span>Excellence</span> in Embroidery</h2>
+        <p class="description-text fade-up" style="transition-delay: 0.05s;">Decades of precision, top-tier machinery, and passionate craftsmanship — the reasons brands trust us with their identity.</p>
+      </div>
+
+      <div class="benefits-flex-row">
+        <!-- Card 1: Digitizing mastery -->
+        <div class="virtue-card fade-up">
+          <div class="icon-container">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="32" width="56" height="36" rx="8" fill="rgba(201,146,42,0.08)" stroke="rgba(201,146,42,0.4)" stroke-width="1.2"/>
+              <path d="M28 48 L34 42 L44 54 L58 38" stroke="#c9922a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <circle cx="28" cy="48" r="3" fill="#c9922a" fill-opacity="0.8"/>
+              <circle cx="58" cy="38" r="3" fill="#c9922a" fill-opacity="0.8"/>
+              <path d="M20 22 L60 22" stroke="rgba(201,146,42,0.5)" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <circle cx="40" cy="20" r="5" fill="rgba(201,146,42,0.2)" stroke="#c9922a" stroke-width="1.2"/>
+              <text x="40" y="74" text-anchor="middle" fill="#c9922a" font-size="7" font-weight="bold" letter-spacing="1">PRECISION</text>
+            </svg>
+          </div>
+          <h4>Expert Digitizing</h4>
+          <p>Master digitizers convert your artwork into flawless stitch files, optimizing density & underlay for perfect results on any fabric.</p>
+        </div>
+
+        <!-- Card 2: Commercial machines -->
+        <div class="virtue-card fade-up delay-100">
+          <div class="icon-container">
+            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="40" width="64" height="30" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(201,146,42,0.45)" stroke-width="1.2"/>
+              <rect x="8" y="18" width="64" height="24" rx="5" fill="rgba(255,255,255,0.03)" stroke="rgba(201,146,42,0.3)" stroke-width="1"/>
+              <circle cx="24" cy="30" r="6" fill="rgba(201,146,42,0.2)" stroke="#c9922a" stroke-width="1.2"/>
+              <circle cx="40" cy="30" r="6" fill="rgba(201,146,42,0.2)" stroke="#c9922a" stroke-width="1.2"/>
+              <circle cx="56" cy="30" r="6" fill="rgba(201,146,42,0.2)" stroke="#c9922a" stroke-width="1.2"/>
+              <line x1="24" y1="36" x2="24" y2="46" stroke="#c9922a" stroke-width="1.5"/>
+              <line x1="40" y1="36" x2="40" y2="46" stroke="#c9922a" stroke-width="1.5"/>
+              <line x1="56" y1="36" x2="56" y2="46" stroke="#c9922a" stroke-width="1.5"/>
+              <rect x="16" y="52" width="48" height="4" rx="2" fill="rgba(201,146,42,0.3)"/>
+              <circle cx="24" cy="48" r="2.5" fill="#c9922a">
+                <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="40" cy="48" r="2.5" fill="#c9922a">
+                <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" begin="0.3s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="56" cy="48" r="2.5" fill="#c9922a">
+                <animate attributeName="opacity" values="0.3;1;0.3" dur="1.2s" begin="0.6s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+          </div>
+          <h4>Commercial Grade Machines</h4>
+          <p>4-head to large-format machines handle bulk orders with zero quality compromise – from caps to full jacket backs.</p>
+        </div>
+
+        <!-- Card 3: Quality control -->
+<div class="virtue-card fade-up delay-200">
+  <div class="icon-container">
+    <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- Top badge -->
+      <path d="M40 12 L50 24 L46 38 L34 38 L30 24 L40 12Z"
+        fill="rgba(201,146,42,0.12)"
+        stroke="#c9922a" stroke-width="1.3"/>
+
+      <path d="M40 20 L44 28 L42 34 L38 34 L36 28 L40 20Z"
+        fill="#c9922a" fill-opacity="0.3"
+        stroke="#c9922a" stroke-width="0.8"/>
+
+      <!-- Main circle -->
+      <circle cx="40" cy="48" r="16"
+        fill="rgba(201,146,42,0.05)"
+        stroke="rgba(201,146,42,0.5)"
+        stroke-width="1.2">
+
+        <!-- Soft pulse animation -->
+        <animate attributeName="opacity"
+          values="0.4;1;0.4"
+          dur="2s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Tick mark -->
+      <path d="M32 48 L38 54 L48 42"
+        stroke="#c9922a"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        fill="none"/>
+
+      <!-- Bottom tag -->
+      <rect x="34" y="64" width="12" height="8" rx="2"
+        fill="rgba(201,146,42,0.2)"/>
+
+      <text x="40" y="73"
+        text-anchor="middle"
+        fill="#c9922a"
+        font-size="7"
+        font-weight="bold">QC</text>
+
+    </svg>
+  </div>
+
+  <h4>Quality Assurance</h4>
+  <p>
+    Every piece undergoes strict inspection for thread tension, registration,
+    and durability — we never ship second best.
+  </p>
+</div>
+
+       <!-- Card 4: Fast turnaround -->
+<div class="virtue-card fade-up delay-100">
+  <div class="icon-container">
+    <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- Outer circle with soft pulse -->
+      <circle cx="40" cy="40" r="26"
+        fill="rgba(201,146,42,0.04)"
+        stroke="rgba(201,146,42,0.45)"
+        stroke-width="1.2">
+        <animate attributeName="opacity"
+          values="0.5;1;0.5"
+          dur="2.5s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Clock hands (STATIC) -->
+      <path d="M40 20 L40 40 L54 48"
+        stroke="#c9922a"
+        stroke-width="2"
+        stroke-linecap="round"/>
+
+      <!-- Center dot -->
+      <circle cx="40" cy="40" r="3" fill="#c9922a"/>
+
+      <!-- Small side detail -->
+      <circle cx="20" cy="30" r="4"
+        fill="rgba(201,146,42,0.2)"
+        stroke="#c9922a"
+        stroke-width="1">
+        <animate attributeName="opacity"
+          values="0.3;1;0.3"
+          dur="2s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <path d="M24 28 L28 32" stroke="#c9922a" stroke-width="1.5"/>
+      <path d="M56 28 L52 32" stroke="#c9922a" stroke-width="1.5"/>
+
+      <!-- Bottom base -->
+      <rect x="36" y="58" width="8" height="10" rx="3"
+        fill="rgba(201,146,42,0.25)"/>
+
+    </svg>
+  </div>
+
+  <h4>Fast Turnaround</h4>
+  <p>
+    Efficient production workflow and rush options available.
+    From sample to bulk, we meet tight deadlines without rushing quality.
+  </p>
+</div>
+
+        <!-- Card 5: Cap & curve expertise -->
+        <div class="virtue-card fade-up delay-200">
+          <div class="icon-container">
+            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 45 Q40 25 62 45" stroke="rgba(201,146,42,0.6)" stroke-width="1.5" fill="none"/>
+              <ellipse cx="40" cy="52" rx="22" ry="12" fill="rgba(201,146,42,0.08)" stroke="#c9922a" stroke-width="1.2"/>
+              <path d="M30 44 L34 34 L46 34 L50 44" fill="rgba(201,146,42,0.15)" stroke="#c9922a" stroke-width="1.2"/>
+              <path d="M35 44 L38 38 L42 38 L45 44" fill="#c9922a" fill-opacity="0.3"/>
+              <text x="40" y="52" text-anchor="middle" font-size="9" fill="#c9922a" font-family="sans-serif" font-weight="bold">HAT</text>
+              <line x1="40" y1="56" x2="40" y2="64" stroke="#c9922a" stroke-width="1.5"/>
+              <rect x="30" y="64" width="20" height="6" rx="2" fill="rgba(201,146,42,0.3)"/>
+              <circle cx="40" cy="34" r="2" fill="#c9922a">
+                <animate attributeName="r" values="2;3;2" dur="1s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+          </div>
+          <h4>Cap & Curve Expertise</h4>
+          <p>Specialized hat frames and curved fixtures ensure crisp, centered embroidery on caps, beanies, and irregular surfaces.</p>
+        </div>
+
+        <!-- Card 6: Dedicated support -->
+        <div class="virtue-card fade-up delay-300">
+          <div class="icon-container">
+            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+              <rect x="18" y="28" width="44" height="34" rx="6" fill="rgba(255,255,255,0.04)" stroke="rgba(201,146,42,0.5)" stroke-width="1.2"/>
+              <path d="M32 40 L48 40" stroke="#c9922a" stroke-width="2" stroke-linecap="round"/>
+              <path d="M32 48 L44 48" stroke="#c9922a" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="58" cy="34" r="6" fill="rgba(201,146,42,0.2)" stroke="#c9922a" stroke-width="1.2"/>
+              <path d="M55 34 L57 36 L61 31" stroke="#c9922a" stroke-width="1.5" fill="none"/>
+              <text x="40" y="68" text-anchor="middle" fill="#c9922a" font-size="7" font-weight="bold">SUPPORT</text>
+              <path d="M30 24 L30 20 L50 20 L50 24" stroke="rgba(201,146,42,0.4)" stroke-width="1.2"/>
+              <circle cx="26" cy="36" r="2.5" fill="#c9922a">
+                <animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+          </div>
+          <h4>Dedicated Support</h4>
+          <p>From artwork consulting to after-sales care, our team ensures a seamless embroidery journey — we're with you every stitch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="section-inner">
+    <div class="section-label reveal">How We Work</div>
+    <h2 class="sec-title reveal">Simple 5-Step <span>Process</span></h2>
+    <p class="sec-sub reveal">From artwork submission to final delivery — clean, fast, and transparent.</p>
+    <div class="process-row reveal">
+      <div class="proc-step">
+        <div class="proc-num">1</div>
+        <h4>Submit Artwork</h4>
+        <p>Send us your logo, image, or design in any format — JPG, PNG, PDF, AI, EPS.</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">2</div>
+        <h4>Get a Quote</h4>
+        <p>Receive a fast, transparent quote based on complexity, size, and format.</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">3</div>
+        <h4>We Digitize</h4>
+        <p>Our expert team manually digitizes your design with precise stitch paths.</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">4</div>
+        <h4>Quality Check</h4>
+        <p>Every file goes through a rigorous QC process before delivery.</p>
+      </div>
+      <div class="proc-step">
+        <div class="proc-num">5</div>
+        <h4>Receive Files</h4>
+        <p>Your files delivered within 24 hours via email in your required format.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="alt-bg">
+  <div class="section-inner">
+    <div class="section-label reveal">Pricing</div>
+    <h2 class="sec-title reveal">Transparent, <span>Fair Pricing</span></h2>
+    <p class="sec-sub reveal">No hidden fees. Starting prices for embroidery digitizing — get a custom quote for complex designs.</p>
+    <div class="pricing-grid reveal">
+      <div class="price-card">
+        <div class="price-label">Basic</div>
+        <div class="price-name">Simple Design</div>
+        <div class="price-amount"><sup>$</sup>8</div>
+        <div class="price-unit">per design</div>
+        <ul class="price-feats">
+          <li>Up to 4" size</li>
+          <li>DST format</li>
+          <li>Turnaround 8 hr</li>
+          <li>Free miner edits</li>
+        </ul>
+        <a href="#" class="btn-outline" onclick="scrollToId('contact')" style="display:inline-block; color: white;background-color: #1e1208; text-align:center; width:100%; font-size:0.85rem; padding:0.7rem">Order Now</a>
+      </div>
+      <div class="price-card featured">
+        <div class="popular-badge">Most Popular</div>
+        <div class="price-label">Professional</div>
+        <div class="price-name">Standard</div>
+        <div class="price-amount"><sup>$</sup>13</div>
+        <div class="price-unit">per design</div>
+        <ul class="price-feats">
+          <li>Up to 8" size</li>
+          <li>Support:Normal</li>
+          <li>All file formats included</li>
+          <li>Turnaround 6 hr</li>
+          <li>Unlimited revisions</li>
+        </ul>
+        <a href="#" class="btn-gold" onclick="scrollToId('contact')" style="display:block; text-align:center; width:100%; font-size:0.85rem; padding:0.7rem">Order Now</a>
+      </div>
+      <div class="price-card">
+        <div class="price-label">Premium</div>
+        <div class="price-name">Complex Design</div>
+        <div class="price-amount"><sup>$</sup>22</div>
+        <div class="price-unit">per design</div>
+        <ul class="price-feats">
+          <li>Any size, any complexity</li>
+          <li>Support:High</li>
+          <li>All formats</li>
+          <li>Turnaround 4 hr</li>
+          <li>Unlimited revisions</li>
+          <li>Base and machine file format</li>
+        </ul>
+        <a href="#" class="btn-outline" onclick="scrollToId('contact')" style="display:inline-block;color: white;background-color: #1e1208; text-align:center; width:100%; font-size:0.85rem; padding:0.7rem">Order Now</a>
+      </div>
+      <div class="price-card">
+        <div class="price-label">Enterprise</div>
+        <div class="price-name">Bulk Orders</div>
+        <div class="price-amount" style="font-size:1.6rem">Custom</div>
+        <div class="price-unit">quote</div>
+        <ul class="price-feats">
+          <li>Exclusive bulk pricing for large orders</li>
+          <li>Priority queue</li>
+          <li>Free consultation included</li>
+          <li>Monthly Plans</li>
+        </ul>
+        <a href="#" class="btn-outline" onclick="scrollToId('contact')" style="display:inline-block;color: white;background-color: #1e1208; text-align:center; width:100%; font-size:0.85rem; padding:0.7rem">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="section-inner">
+    <div class="section-label reveal">Testimonials</div>
+    <h2 class="sec-title reveal">What Our <span>Clients Say</span></h2>
+    <div class="testi-grid reveal">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Outstanding digitizing quality. Every design stitches out perfectly on our jerseys. The fastest turnaround in the industry."</p>
+        <div class="testi-author">
+          <div class="t-avatar ta1">JR</div>
+          <div><div class="t-name">James Reynolds</div><div class="t-role">SportsPro Apparel, USA</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"They rebuilt our entire website and our conversion rate jumped 40%. Professional, responsive, and incredibly creative team."</p>
+        <div class="testi-author">
+          <div class="t-avatar ta2">SF</div>
+          <div><div class="t-name">Sarah Fletcher</div><div class="t-role">Boutique Fashion, UK</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Our brand identity is now something we're genuinely proud of. ModexTech understood our vision better than we did ourselves."</p>
+        <div class="testi-author">
+          <div class="t-avatar ta3">MK</div>
+          <div><div class="t-name">Marco Kübler</div><div class="t-role">Tech Startup, Germany</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"The patch designs are incredible. Fine borders, clean details — exactly what our tactical apparel line needed. Will order again."</p>
+        <div class="testi-author">
+          <div class="t-avatar ta4">AP</div>
+          <div><div class="t-name">Alex Parker</div><div class="t-role">Tactical Wear, Australia</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!---------------Contact Form------------------>
+
+
+<section id="contact" style="padding: 80px 0;">
+    <div class="container">
+        <div class="contact-wrapper reveal">
+            <div class="contact-info">
+                <h3 style="font-size: 2rem; margin-bottom: 20px;">Let’s create something great</h3>
+                <p style="margin-bottom: 30px; color: var(--muted);">Tell us about your project. We respond within 2 hours.</p>
+                <div style="margin-bottom: 25px;">
+                    <div style="display: flex; align-items: center; margin-bottom: 18px;"><i class="fas fa-envelope fa-fw"></i> Modextechsolution@gmail.com</div>
+                    <div style="display: flex; align-items: center; margin-bottom: 18px;"><i class="fas fa-phone-alt fa-fw"></i>+1 647 250-7087</div>
+                    <div style="display: flex; align-items: center;"><i class="fas fa-map-marker-alt fa-fw"></i> Canada</div>
+                </div>
+                <div style="display: flex; gap: 15px; font-size: 1.6rem;">
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" style="color: var(--primary);"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form action="contact.php" method="post">
+                    <input type="text" name="name" placeholder="Your name" required>
+                    <input type="email" name="email" placeholder="Email address" required>
+                    <textarea name="message" rows="3" placeholder="What service are you interested in?" required></textarea>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-banner" id="contact">
+  <h2>Ready to Start Your Project?</h2>
+  <p>Get a free quote within 2 hours. No commitment required. We respond fast — always.</p>
+  <a href="mailto:hello@modextech.com" class="btn-white">📧 Email Us a Quote</a>
+  <a href="https://wa.me/16472507087" class="btn-wh-outline" target="_blank">💬 WhatsApp Us</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="footer-logo" onclick="showPage('home')">Modex<span>Tech</span></a>
+      <p class="footer-about">Premium embroidery digitizing, vector art, custom patches, web development, and graphic design. Trusted by 500+ clients in 40+ countries.</p>
+      <div class="social-row">
+       <a href="#" class="soc-btn"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="soc-btn"><i class="bi bi-instagram"></i></a>
+  
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#">Embroidery Digitizing</a></li>
+        <li><a href="#">Vector Art</a></li>
+        <li><a href="#">Custom Patches</a></li>
+        <li><a href="#">3D Puff Digitizing</a></li>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Graphic Design</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#" onclick="showPage('portfolio')">Portfolio</a></li>
+        <li><a href="#">Process</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="mailto:modextechsolutions@gmail.com">modextechsolutions@gmail.com</a></li>
+        <li><a href="https://wa.me/16472507087">WhatsApp Us : +1 647 250-7087 </a></li>
+        <li><a href="#">Toronto, Canada</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 ModexTech. All rights reserved.</span>
+    <span>Embroidery Digitizing · Vector Art · Web Development · Graphic Design</span>
+  </div>
+</footer>
+
+</div><!-- end page-home -->
+
+<!-- ══════════ PORTFOLIO PAGE ══════════ -->
+<div class="page" id="page-portfolio">
+
+<div style="background:var(--cream); padding:120px 5% 60px;">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div class="section-label">Our Portfolio</div>
+    <h1 style="font-family:'Playfair Display',serif; font-size:clamp(2.5rem,5vw,3.8rem); font-weight:700; color:var(--brown); letter-spacing:-0.02em; margin-bottom:0.8rem;">All <span style="color:var(--gold)">Projects</span></h1>
+    <p style="color:var(--muted); font-size:1rem; max-width:520px; line-height:1.7;">Browse our complete work across embroidery digitizing, vector art, patches, web development, and graphic design.</p>
+  </div>
+</div>
+
+<section>
+  <div class="section-inner">
+    <div class="portfolio-filters">
+      <button class="filter-btn active" onclick="filterPort(this,'all')">All Work</button>
+      <button class="filter-btn" onclick="filterPort(this,'embroidery')">Embroidery</button>
+      <button class="filter-btn" onclick="filterPort(this,'vector')">Vector Art</button>
+      <button class="filter-btn" onclick="filterPort(this,'web')">Web Dev</button>
+      <button class="filter-btn" onclick="filterPort(this,'graphic')">Graphic Design</button>
+    </div>
+
+    <div class="portfolio-masonry" id="portGrid">
+
+      <!-- EMBROIDERY ITEMS -->
+      <div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 1.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 1.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Monogram Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 2.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 2.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>T-Shirt Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 3.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 3.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Jacket Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 4.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 4.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Monogram Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 5.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 5.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Detailed Embroidery</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 6.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 6.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Character Embroidery</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 7.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 7.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>T-shirt Embroidery</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 8.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 8.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Character Embroidery</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 10.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 10.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Halloween Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 11.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 11.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Logo Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 12.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 12.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Nike Logo Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 13.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 13.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Logo Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 14.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 14.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Hardack Logo Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 15.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 15.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Car Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 20.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 19.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Brand Logo Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 16.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 16.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Halloween Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 17.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 17.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Character Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 20.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 20.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Brand Logo Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 18.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 18.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Character Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery design 19.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery design 19.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Brand Logo Embroidery</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="embroidery">
+  <a href="./images/embroidery 9.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb1">
+      <img src="./images/embroidery 9.jpeg" alt="Embroidery">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Embroidery</div>
+    <h3>Character Embroidery</h3>
+  </div>
+</div>
+
+
+      <!-- VECTOR ITEMS -->
+<div class="port-item" data-cat="vector">
+  <a href="./images/T-shirt print.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/T-shirt print.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>T-Shirt Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/designing 8.jpg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/designing 8.jpg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>T-Shirt Character Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/digitizing 4.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/digitizing 4.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>T-Shirt Character</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/digitizing 5.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/digitizing 5.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Honey Comb Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Vector Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design 1.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design 1.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Detailed Print</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design 2.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design 2.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>T-Shirt Back design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design 3.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design 3.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Vector T-Shirt Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/img3.jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/img3.jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Vector Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design (1).jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design (1).jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Vector Designing</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design (2).jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design (2).jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Character Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design (3).jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design (3).jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Vector Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="vector">
+  <a href="./images/vector design (4).jpeg" target="_blank" class="port-thumb-lg">
+    <div class="port-inner gb2">
+      <img src="./images/vector design (4).jpeg" alt="Vector Eagle" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <div class="port-hover">
+      <span class="port-hover-text">View</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Vector</div>
+    <h3>Character Design</h3>
+  </div>
+</div>
+
+      <!-- WEBSITE ================= ITEMS -->
+     <div class="port-item" data-cat="web">
+
+  <a href="https://hsproperty-ne.com/" target="_blank" class="port-thumb-lg">
+    
+    <div class="port-inner gb2">
+      <img src="./images/h&s logo.png" alt="Project" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+
+    <div class="port-hover">
+      <span class="port-hover-text">View Project</span>
+    </div>
+
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Web Development</div>
+    <h3>Real Estate </h3>
+    <p>Next.js, resposive, custom theme</p>
+  </div>
+
+</div>
+
+     <div class="port-item" data-cat="web">
+
+  <a href="https://abdulmuqsitkhan136.github.io/QC-Calligraphy/" target="_blank" class="port-thumb-lg">
+    
+    <div class="port-inner gb7">
+      <img src="./images/QC calligraphy logo.png" alt="Project" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+
+    <div class="port-hover">
+      <span class="port-hover-text">View Project</span>
+    </div>
+
+  </a>
+
+  <div class="port-details">
+    <div class="g-cat">Web Development</div>
+    <h3>QuickCalligraphy</h3>
+    <p>React, Node.js, animated</p>
+  </div>
+
+</div>
+
+      <!--------------------- GRAPHIC DESIGN ITEMS --------------------->
+<!-- ========== GRAPHIC DESIGN ITEMS (FIXED) ========== -->
+<!-- ========== GRAPHIC DESIGN ITEMS (FIXED: click opens full image) ========== -->
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (1).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (1).jpeg" alt="Brand Logo Design">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Brand Logo Design</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (2).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (2).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (3).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (3).jpeg" alt="Minimal Brand Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Minimal Brand Logo</h3>
+  </div>
+</div>
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (4).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (4).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (5).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (5).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (6).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (6).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (7).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (7).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (8).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (8).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (9).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (9).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (10).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (10).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (11).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (11).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+
+<div class="port-item" data-cat="graphic">
+  <a href="./images/graphic designing logo (12).jpeg" target="_blank" class="port-thumb-lg">
+    <img src="./images/graphic designing logo (12).jpeg" alt="Modern Identity Logo">
+    <div class="port-hover">
+      <span class="port-hover-text">View Logo</span>
+    </div>
+  </a>
+  <div class="port-details">
+    <div class="g-cat">Graphic Design</div>
+    <h3>Modern Identity Logo</h3>
+  </div>
+</div>
+
+
+    </div><!-- end portGrid -->
+  </div>
+</section>
+
+<div class="cta-banner">
+  <h2>Have a Project in Mind?</h2>
+  <p>Let's create something amazing together. Free quote in 2 hours.</p>
+  <a href="https://wa.me/16472507087" class="btn-white" target="_blank">💬 Start on WhatsApp</a>
+  <a href="mailto:modextechsolution@gmail.com" class="btn-wh-outline">📧 Email Us</a>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="footer-logo" onclick="showPage('home')">Modex<span>Tech</span></a>
+      <p class="footer-about">Premium embroidery digitizing, vector art, custom patches, web development, and graphic design.</p>
+      <div class="social-row">
+        <a href="#" class="soc-btn"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="soc-btn"><i class="bi bi-instagram"></i></a>
+  
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#">Embroidery Digitizing</a></li>
+        <li><a href="#">Vector Art</a></li>
+        <li><a href="#">Custom Patches</a></li>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Graphic Design</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('portfolio')">Portfolio</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="mailto:hello@modextech.com">modextechsolutions@gmail.com</a></li>
+        <li><a href="https://wa.me/16472507087">WhatsApp</a></li>
+        <li><a href="#">Canada, Toronto</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 ModexTech. All rights reserved.</span>
+  </div>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
